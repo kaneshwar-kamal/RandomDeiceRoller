@@ -46,7 +46,7 @@ class _GradientContainerState extends State<GradientContainer> {
               // 1. Title
               Padding(
                 padding: const EdgeInsets.only(top: 20), 
-                child: styledText("Random Dice Roller ", Colors.black),
+                child: styledText("Random Dice Roller", Colors.black),
               ),
 
               // 2. Dice and Button Group
@@ -65,7 +65,7 @@ class _GradientContainerState extends State<GradientContainer> {
                       textStyle: const TextStyle(fontSize: 28),
                     ),
                     child: const styledText(
-                      " Roll Dice ",
+                      "Roll Dice",
                       Color.fromARGB(255, 16, 0, 0),
                     ),
                   ),
