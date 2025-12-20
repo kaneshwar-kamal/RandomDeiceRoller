@@ -1,6 +1,6 @@
 # firstapp
 
-A new Flutter project.
+My first basic flutter app project.
 
 ## Getting Started
 
